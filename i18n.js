@@ -8,15 +8,16 @@
 const TEXTOS = {
   // Textos que não estão no HTML: precisam das três línguas aqui
   pt: {
-    "meta.title": "Loude — Sites, sistemas e lojas virtuais",
-    "meta.desc": "Desenvolvedor freelancer: sites profissionais, lojas virtuais e sistemas sob medida para pequenos negócios.",
+    "meta.title": "VizyonPro — Sites, sistemas e lojas virtuais",
+    "meta.desc": "Desenvolvedora freelancer: sites profissionais, lojas virtuais e sistemas sob medida para pequenos negócios.",
     "dan.assunto": "Quero uma plataforma parecida com o Danlingo",
+    "tsb.assunto": "Quero uma loja virtual parecida com a TAH SH BEAUTIQUE",
     "msg.zap": "Olá, {nome}! Vi seu portfólio e quero conversar sobre um projeto.",
     "msg.form": "Olá, {nome}! Meu nome é {cliente}.\nServiço: {servico}\n\n{msg}",
   },
 
   en: {
-    "meta.title": "Loude — Websites, systems and online stores",
+    "meta.title": "VizyonPro — Websites, systems and online stores",
     "meta.desc": "Freelance developer: professional websites, online stores and custom systems for small businesses.",
     "msg.zap": "Hi {nome}! I saw your portfolio and I'd like to talk about a project.",
     "msg.form": "Hi {nome}! My name is {cliente}.\nService: {servico}\n\n{msg}",
@@ -62,6 +63,18 @@ const TEXTOS = {
     "dan.codigo": "View code on GitHub",
     "dan.quero": "I want a platform like this",
     "dan.assunto": "I'd like a platform similar to Danlingo",
+    "tsb.tela": "Skincare and beauty, delivered",
+    "tsb.tipo": "Online store · Beauty and cosmetics",
+    "tsb.desc": "A complete online cosmetics store: shoppers browse the catalog, fill their cart and pay with Pix, card or boleto. The owner manages products, shipping and coupons herself through a simple dashboard, without touching code.",
+    "tsb.l1": "Catalog with categories, search and filters",
+    "tsb.l2": "Cart with discount coupons and shipping calculation",
+    "tsb.l3": "Payments via Mercado Pago: Pix, card in up to 6 installments and boleto",
+    "tsb.l4": "Address filled in automatically from the postal code",
+    "tsb.l5": "Dashboard for the store to edit products, shipping and coupons",
+    "tsb.l6": "Email notification for every new order",
+    "tsb.l7": "Prices always checked on the server, plus automated tests",
+    "tsb.quero": "I want a store like this",
+    "tsb.assunto": "I'd like an online store similar to TAH SH BEAUTIQUE",
 
     "faixa.texto": "Like what you see? Tell me about your business and I'll put together a proposal.",
 
@@ -128,7 +141,7 @@ const TEXTOS = {
   },
 
   fr: {
-    "meta.title": "Loude — Sites web, systèmes et boutiques en ligne",
+    "meta.title": "VizyonPro — Sites web, systèmes et boutiques en ligne",
     "meta.desc": "Développeur freelance : sites professionnels, boutiques en ligne et systèmes sur mesure pour les petites entreprises.",
     "msg.zap": "Bonjour {nome} ! J'ai vu votre portfolio et j'aimerais parler d'un projet.",
     "msg.form": "Bonjour {nome} ! Je m'appelle {cliente}.\nService : {servico}\n\n{msg}",
@@ -174,6 +187,18 @@ const TEXTOS = {
     "dan.codigo": "Voir le code sur GitHub",
     "dan.quero": "Je veux une plateforme comme celle-ci",
     "dan.assunto": "Je voudrais une plateforme semblable à Danlingo",
+    "tsb.tela": "Soins et beauté livrés chez vous",
+    "tsb.tipo": "Boutique en ligne · Beauté et cosmétiques",
+    "tsb.desc": "Une boutique de cosmétiques complète : la cliente parcourt le catalogue, remplit son panier et paie par Pix, carte ou boleto. La propriétaire gère elle-même produits, livraison et codes promo depuis un tableau de bord simple, sans toucher au code.",
+    "tsb.l1": "Catalogue avec catégories, recherche et filtres",
+    "tsb.l2": "Panier avec code promo et calcul de la livraison",
+    "tsb.l3": "Paiement via Mercado Pago : Pix, carte jusqu'à 6 fois et boleto",
+    "tsb.l4": "Adresse remplie automatiquement à partir du code postal",
+    "tsb.l5": "Tableau de bord pour gérer produits, livraison et codes promo",
+    "tsb.l6": "Notification par e-mail à chaque nouvelle commande",
+    "tsb.l7": "Prix toujours vérifiés côté serveur et tests automatiques",
+    "tsb.quero": "Je veux une boutique comme celle-ci",
+    "tsb.assunto": "J'aimerais une boutique en ligne comme TAH SH BEAUTIQUE",
 
     "faixa.texto": "Un projet vous plaît ? Parlez-moi de votre activité et je vous prépare une proposition.",
 
@@ -220,8 +245,8 @@ const TEXTOS = {
     "passo4.t": "Mise en ligne",
     "passo4.p": "Je mets tout en ligne, je vous apprends à l'utiliser et je reste disponible 30 jours.",
 
-    "sobre.ola": "Enchanté, je suis",
-    "sobre.p1": "Je suis développeur full stack et étudiant en informatique. Je travaille sur le front-end comme sur le back-end : je peux livrer aussi bien une page simple qu'un système complet avec base de données et connexion.",
+    "sobre.ola": "Enchantée, je suis",
+    "sobre.p1": "Je suis développeuse full stack et étudiante en informatique. Je travaille sur le front-end comme sur le back-end : je peux livrer aussi bien une page simple qu'un système complet avec base de données et connexion.",
     "sobre.p2": "J'aime les projets où la technologie résout un vrai problème : l'agenda qui vit dans un cahier, le client qui ne trouve pas vos coordonnées, la vente perdue faute de boutique en ligne.",
     "sobre.htmlcss": "HTML et CSS",
 
