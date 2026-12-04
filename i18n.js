@@ -75,6 +75,16 @@ const TEXTOS = {
     "tsb.l7": "Prices always checked on the server, plus automated tests",
     "tsb.quero": "I want a store like this",
     "tsb.assunto": "I'd like an online store similar to TAH SH BEAUTIQUE",
+    "outros.titulo": "Demo websites",
+    "outros.sub": "Fictional businesses, real websites: open them and try them as if you were the customer.",
+    "demo.selo": "Demo",
+    "demo.abrir": "Try the website",
+    "demo.salao.tipo": "Booking website · Beauty salon",
+    "demo.salao.desc": "Customers pick a service, a day and a free slot, and the salon receives the booking ready to go. No phone calls, no notebook.",
+    "demo.rest.tipo": "Online menu · Restaurant",
+    "demo.rest.desc": "Menu by category, a cart with the total, and the order sent straight to the restaurant's WhatsApp, with no app fees.",
+    "demo.clin.tipo": "Business website · Clinic",
+    "demo.clin.desc": "Specialties, online booking by time of day, and answers to the questions patients ask most.",
 
     "faixa.texto": "Like what you see? Tell me about your business and I'll put together a proposal.",
 
@@ -199,6 +209,16 @@ const TEXTOS = {
     "tsb.l7": "Prix toujours vérifiés côté serveur et tests automatiques",
     "tsb.quero": "Je veux une boutique comme celle-ci",
     "tsb.assunto": "J'aimerais une boutique en ligne comme TAH SH BEAUTIQUE",
+    "outros.titulo": "Sites de démonstration",
+    "outros.sub": "Des commerces fictifs, de vrais sites : ouvrez-les et testez-les comme un client.",
+    "demo.selo": "Démo",
+    "demo.abrir": "Tester le site",
+    "demo.salao.tipo": "Site de réservation · Salon de beauté",
+    "demo.salao.desc": "Le client choisit la prestation, le jour et un créneau libre, et le salon reçoit la réservation prête. Sans appel ni carnet.",
+    "demo.rest.tipo": "Menu en ligne · Restaurant",
+    "demo.rest.desc": "Menu par catégorie, panier avec total et commande envoyée directement sur le WhatsApp du restaurant, sans frais d'application.",
+    "demo.clin.tipo": "Site vitrine · Clinique",
+    "demo.clin.desc": "Spécialités, prise de rendez-vous en ligne par créneau et réponses aux questions fréquentes des patients.",
 
     "faixa.texto": "Un projet vous plaît ? Parlez-moi de votre activité et je vous prépare une proposition.",
 

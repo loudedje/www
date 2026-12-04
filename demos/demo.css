@@ -1,0 +1,25 @@
+/* Faixa que identifica as páginas como demonstração da VizyonPro */
+.demo-faixa {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  padding: 8px 16px; background: #13213f; color: #fff;
+  font: 500 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center;
+}
+.demo-faixa strong { color: #ffc83d; }
+.demo-faixa a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.demo-aviso {
+  position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 20px;
+  background: rgba(10, 15, 30, .55);
+}
+.demo-aviso[hidden] { display: none; }
+.demo-aviso > div {
+  width: min(440px, 100%); background: #fff; color: #1b1b1b; border-radius: 18px; padding: 24px;
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+.demo-aviso h2 { font-size: 20px; margin: 0 0 8px; }
+.demo-aviso pre {
+  white-space: pre-wrap; background: #f3f4f6; border-radius: 10px; padding: 12px; font: 13px/1.5 ui-monospace, monospace; margin: 12px 0;
+}
+.demo-aviso button {
+  width: 100%; border: 0; border-radius: 999px; padding: 12px; background: #13213f; color: #fff; font: 600 15px system-ui, sans-serif; cursor: pointer;
+}

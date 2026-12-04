@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Viva — Demonstração VizyonPro</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="demo.css">
+  <style>
+    :root { --verde: #0f9b8e; --verde-escuro: #134e4a; --menta: #d5efe8; --papel: #f6fbfa; --linha: #cfe6e0; }
+    * { box-sizing: border-box; margin: 0; }
+    body { background: var(--papel); color: var(--verde-escuro); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+    .logo { font-weight: 800; font-size: 22px; display: flex; align-items: center; gap: 8px; }
+    .logo::before { content: "+"; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: var(--verde); color: #fff; }
+    nav a { margin-left: 18px; color: inherit; text-decoration: none; font-weight: 600; font-size: 15px; }
+    .hero { display: grid; gap: 32px; padding: 40px 0; align-items: center; }
+    @media (min-width: 860px) { .hero { grid-template-columns: 1.1fr 1fr; } }
+    .hero h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.1; }
+    .hero p { margin-top: 14px; max-width: 46ch; opacity: .85; }
+    .btn { display: inline-block; margin-top: 22px; background: var(--verde); color: #fff; border: 0; border-radius: 999px; padding: 14px 24px; font: 700 16px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+    .numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .numeros div { background: #fff; border: 1px solid var(--linha); border-radius: 16px; padding: 18px; text-align: center; }
+    .numeros b { display: block; font-size: 28px; color: var(--verde); }
+    .numeros small { font-size: 13px; opacity: .75; }
+    section h2 { font-size: 28px; margin-bottom: 18px; }
+    .secao { padding: 40px 0; }
+    .especialidades { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+    .esp { background: #fff; border: 1px solid var(--linha); border-radius: 18px; padding: 20px; }
+    .esp span { font-size: 28px; }
+    .esp h3 { margin: 8px 0 4px; font-size: 18px; }
+    .esp p { font-size: 14px; opacity: .75; }
+    .agendar { background: var(--verde-escuro); color: #fff; border-radius: 24px; padding: 28px; display: grid; gap: 24px; }
+    @media (min-width: 860px) { .agendar { grid-template-columns: 1fr 1.2fr; } }
+    .agendar p { opacity: .85; margin-top: 8px; }
+    form { display: grid; gap: 12px; }
+    @media (min-width: 560px) { form { grid-template-columns: 1fr 1fr; } form .inteiro { grid-column: 1 / -1; } }
+    label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+    input, select { border: 0; border-radius: 12px; padding: 12px; font: 16px system-ui, sans-serif; color: var(--verde-escuro); background: #fff; }
+    form .btn { margin-top: 4px; background: #5eead4; color: var(--verde-escuro); }
+    details { background: #fff; border: 1px solid var(--linha); border-radius: 14px; padding: 16px 18px; }
+    details + details { margin-top: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin-top: 8px; opacity: .8; }
+    footer { padding: 28px 0; font-size: 14px; opacity: .7; border-top: 1px solid var(--linha); margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="demo-faixa"><span><strong>Site de demonstração</strong> criado pela VizyonPro. A clínica é fictícia.</span><a href="../#projetos">Voltar para a VizyonPro</a></div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo">Clínica Viva</div>
+      <nav><a href="#especialidades">Especialidades</a><a href="#agendar">Agendar</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Cuidado de perto, consulta sem fila de espera.</h1>
+        <p>Atendimento particular e por convênio, com retorno incluso. Marque sua consulta online em menos de um minuto.</p>
+        <a class="btn" href="#agendar">Marcar consulta</a>
+      </div>
+      <div class="numeros">
+        <div><b>12</b><small>especialistas</small></div>
+        <div><b>4,9★</b><small>avaliação média</small></div>
+        <div><b>48h</b><small>para consultar</small></div>
+      </div>
+    </section>
+
+    <section class="secao" id="especialidades">
+      <h2>Especialidades</h2>
+      <div class="especialidades" id="lista"></div>
+    </section>
+
+    <section class="secao">
+      <div class="agendar" id="agendar">
+        <div>
+          <h2>Agende sua consulta</h2>
+          <p>Escolha a especialidade e o melhor período. A recepção confirma em até 2 horas no horário comercial.</p>
+        </div>
+        <form id="form">
+          <label class="inteiro">Nome completo <input id="nome" required autocomplete="name"></label>
+          <label>Especialidade <select id="esp"></select></label>
+          <label>Período <select id="periodo"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
+          <label>Data <input type="date" id="data" required></label>
+          <label>Atendimento <select id="tipo"><option>Particular</option><option>Convênio</option></select></label>
+          <button class="btn inteiro">Solicitar agendamento</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao">
+      <h2>Dúvidas frequentes</h2>
+      <details><summary>Quais convênios vocês atendem?</summary><p>Atendemos os principais convênios da região. Informe o seu no agendamento e confirmamos a cobertura antes da consulta.</p></details>
+      <details><summary>O retorno é cobrado?</summary><p>Não. O retorno em até 30 dias, com a mesma especialidade, está incluso no valor da consulta.</p></details>
+      <details><summary>Posso remarcar?</summary><p>Sim, com até 24 horas de antecedência, sem custo.</p></details>
+    </section>
+  </div>
+
+  <footer><div class="wrap">Clínica Viva · Seg a sex, 7h às 20h · Este é um site de demonstração.</div></footer>
+
+  <div class="demo-aviso" id="aviso" hidden role="dialog" aria-modal="true" aria-labelledby="aviso-titulo">
+    <div>
+      <h2 id="aviso-titulo">Pedido enviado ✅</h2>
+      <p>Num site real, a recepção receberia este pedido de agendamento:</p>
+      <pre id="aviso-msg"></pre>
+      <button id="fechar">Entendi</button>
+    </div>
+  </div>
+
+  <script>
+    const ESP = [
+      ["🩺", "Clínica geral", "Check-up, exames de rotina e encaminhamentos."],
+      ["❤️", "Cardiologia", "Eletrocardiograma e acompanhamento da pressão."],
+      ["🧒", "Pediatria", "Do recém-nascido ao adolescente."],
+      ["🦴", "Ortopedia", "Dores nas costas, articulações e lesões."],
+      ["🌸", "Ginecologia", "Preventivo, pré-natal e saúde da mulher."],
+      ["🧠", "Psicologia", "Sessões presenciais e online."],
+    ];
+    document.getElementById("lista").innerHTML = ESP.map(([e, n, d]) =>
+      `<article class="esp"><span aria-hidden="true">${e}</span><h3>${n}</h3><p>${d}</p></article>`).join("");
+    document.getElementById("esp").innerHTML = ESP.map(([, n]) => `<option>${n}</option>`).join("");
+    const data = document.getElementById("data");
+    data.min = new Date().toISOString().slice(0, 10);
+
+    const aviso = document.getElementById("aviso");
+    document.getElementById("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const v = (id) => document.getElementById(id).value;
+      const dia = new Date(v("data") + "T12:00").toLocaleDateString("pt-BR");
+      document.getElementById("aviso-msg").textContent =
+        `Paciente: ${v("nome")}\nEspecialidade: ${v("esp")}\nData: ${dia} (${v("periodo")})\nAtendimento: ${v("tipo")}`;
+      aviso.hidden = false;
+      document.getElementById("fechar").focus();
+    });
+    document.getElementById("fechar").onclick = () => (aviso.hidden = true);
+  </script>
+</body>
+</html>

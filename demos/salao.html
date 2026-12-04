@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Aurora — Demonstração VizyonPro</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="demo.css">
+  <style>
+    :root { --rosa: #c2477a; --rosa-claro: #fbe3ec; --vinho: #3b1a28; --papel: #fff8f9; --linha: #f1d3de; }
+    * { box-sizing: border-box; margin: 0; }
+    body { background: var(--papel); color: var(--vinho); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .wrap { width: min(1040px, 100% - 32px); margin-inline: auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+    .logo { font: italic 700 26px Georgia, serif; }
+    header a { color: var(--rosa); font-weight: 600; text-decoration: none; }
+    .hero { text-align: center; padding: 48px 0 32px; }
+    .hero h1 { font: 700 clamp(34px, 6vw, 56px)/1.08 Georgia, serif; max-width: 16ch; margin-inline: auto; }
+    .hero p { margin: 14px auto 0; max-width: 48ch; opacity: .8; }
+    .agenda { display: grid; gap: 24px; padding: 24px 0 64px; }
+    @media (min-width: 880px) { .agenda { grid-template-columns: 1.2fr 1fr; align-items: start; } }
+    .bloco { background: #fff; border: 1px solid var(--linha); border-radius: 20px; padding: 22px; }
+    .bloco h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 14px; color: var(--rosa); }
+    .bloco + .bloco { margin-top: 16px; }
+    .servicos { display: grid; gap: 10px; }
+    .servico { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; text-align: left; border: 1.5px solid var(--linha); border-radius: 14px; padding: 14px 16px; background: #fff; color: inherit; font: inherit; cursor: pointer; }
+    .servico small { display: block; opacity: .7; }
+    .servico[aria-pressed="true"] { border-color: var(--rosa); background: var(--rosa-claro); }
+    .servico b { white-space: nowrap; }
+    .dias, .horas { display: grid; gap: 8px; }
+    .dias { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .horas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .dias button, .horas button { border: 1.5px solid var(--linha); background: #fff; color: inherit; border-radius: 12px; padding: 10px 4px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+    .dias button small { display: block; font-weight: 400; font-size: 11px; text-transform: uppercase; }
+    .dias button[aria-pressed="true"], .horas button[aria-pressed="true"] { background: var(--rosa); border-color: var(--rosa); color: #fff; }
+    .horas button:disabled { opacity: .35; text-decoration: line-through; cursor: not-allowed; }
+    .resumo { position: sticky; top: 56px; }
+    .resumo dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; margin-bottom: 18px; }
+    .resumo dt { opacity: .65; }
+    .resumo dd { font-weight: 600; text-align: right; }
+    label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+    input { border: 1.5px solid var(--linha); border-radius: 12px; padding: 12px; font: 16px system-ui, sans-serif; color: inherit; }
+    .confirmar { width: 100%; border: 0; border-radius: 999px; padding: 14px; background: var(--rosa); color: #fff; font: 700 16px system-ui, sans-serif; cursor: pointer; }
+    .confirmar:disabled { opacity: .4; cursor: not-allowed; }
+    footer { text-align: center; padding: 28px 0; font-size: 14px; opacity: .7; border-top: 1px solid var(--linha); }
+  </style>
+</head>
+<body>
+  <div class="demo-faixa"><span><strong>Site de demonstração</strong> criado pela VizyonPro. O salão é fictício.</span><a href="../#projetos">Voltar para a VizyonPro</a></div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo">Studio Aurora</div>
+      <a href="#agendar">Agendar</a>
+    </header>
+    <section class="hero">
+      <h1>Tranças e cuidados com hora marcada.</h1>
+      <p>Escolha o serviço, o dia e o horário livre. A confirmação chega no seu WhatsApp, sem ligação e sem espera.</p>
+    </section>
+
+    <section class="agenda" id="agendar">
+      <div>
+        <div class="bloco">
+          <h2>1. Serviço</h2>
+          <div class="servicos" id="servicos"></div>
+        </div>
+        <div class="bloco">
+          <h2>2. Dia</h2>
+          <div class="dias" id="dias"></div>
+        </div>
+        <div class="bloco">
+          <h2>3. Horário</h2>
+          <div class="horas" id="horas"></div>
+        </div>
+      </div>
+
+      <form class="bloco resumo" id="form">
+        <h2>Seu agendamento</h2>
+        <dl>
+          <dt>Serviço</dt><dd id="r-servico">—</dd>
+          <dt>Duração</dt><dd id="r-duracao">—</dd>
+          <dt>Quando</dt><dd id="r-quando">—</dd>
+          <dt>Valor</dt><dd id="r-valor">—</dd>
+        </dl>
+        <label>Seu nome <input id="nome" autocomplete="name" required></label>
+        <button class="confirmar" id="confirmar" disabled>Confirmar agendamento</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>Studio Aurora · Ter a sáb, 9h às 19h · Este é um site de demonstração.</footer>
+
+  <div class="demo-aviso" id="aviso" hidden role="dialog" aria-modal="true" aria-labelledby="aviso-titulo">
+    <div>
+      <h2 id="aviso-titulo">Horário reservado ✅</h2>
+      <p>Num site real, o salão receberia este pedido e o horário sairia da agenda:</p>
+      <pre id="aviso-msg"></pre>
+      <button id="fechar">Entendi</button>
+    </div>
+  </div>
+
+  <script>
+    const SERVICOS = [
+      { nome: "Box braids", desc: "Tamanho médio, cabelo incluso", min: 300, preco: 180 },
+      { nome: "Nagô", desc: "Até 10 tranças", min: 90, preco: 120 },
+      { nome: "Hidratação", desc: "Com cronograma capilar", min: 60, preco: 90 },
+      { nome: "Corte e finalização", desc: "Para cabelos crespos e cacheados", min: 75, preco: 110 },
+    ];
+    const HORAS = ["09:00", "10:30", "13:00", "14:30", "16:00", "17:30", "18:00", "18:30"];
+    const dur = (m) => m >= 60 ? Math.floor(m / 60) + "h" + (m % 60 || "") : m + " min";
+    const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const estado = { servico: null, dia: null, hora: null };
+
+    // Próximos 7 dias de funcionamento (terça a sábado)
+    const dias = [];
+    for (let d = new Date(); dias.length < 7; d.setDate(d.getDate() + 1)) {
+      if (d.getDay() >= 2 && d.getDay() <= 6) dias.push(new Date(d));
+    }
+    // Ocupa alguns horários de forma fixa, para parecer uma agenda real
+    const ocupado = (i, h) => (i * 3 + h) % 5 === 0;
+
+    const elServ = document.getElementById("servicos");
+    SERVICOS.forEach((s, i) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "servico";
+      b.innerHTML = `<span>${s.nome}<small>${s.desc} · ${dur(s.min)}</small></span><b>${brl(s.preco)}</b>`;
+      b.onclick = () => { estado.servico = i; atualizar(); };
+      elServ.append(b);
+    });
+
+    const elDias = document.getElementById("dias");
+    dias.forEach((d, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = `<small>${d.toLocaleDateString("pt-BR", { weekday: "short" }).replace(".", "")}</small>${d.getDate()}`;
+      b.onclick = () => { estado.dia = i; estado.hora = null; atualizar(); };
+      elDias.append(b);
+    });
+
+    function atualizar() {
+      elServ.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", i === estado.servico));
+      elDias.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", i === estado.dia));
+      const elHoras = document.getElementById("horas");
+      elHoras.innerHTML = "";
+      HORAS.forEach((h, j) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = h;
+        b.disabled = estado.dia === null || ocupado(estado.dia, j);
+        b.setAttribute("aria-pressed", h === estado.hora);
+        b.onclick = () => { estado.hora = h; atualizar(); };
+        elHoras.append(b);
+      });
+      const s = SERVICOS[estado.servico];
+      document.getElementById("r-servico").textContent = s ? s.nome : "—";
+      document.getElementById("r-duracao").textContent = s ? dur(s.min) : "—";
+      document.getElementById("r-valor").textContent = s ? brl(s.preco) : "—";
+      document.getElementById("r-quando").textContent = estado.dia !== null && estado.hora
+        ? `${dias[estado.dia].toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}, ${estado.hora}` : "—";
+      document.getElementById("confirmar").disabled = !(s && estado.dia !== null && estado.hora);
+    }
+
+    const aviso = document.getElementById("aviso");
+    document.getElementById("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("nome").value.trim() || "Cliente";
+      document.getElementById("aviso-msg").textContent =
+        `Novo agendamento\n\nCliente: ${nome}\nServiço: ${SERVICOS[estado.servico].nome}\nQuando: ${document.getElementById("r-quando").textContent}\nValor: ${brl(SERVICOS[estado.servico].preco)}`;
+      aviso.hidden = false;
+      document.getElementById("fechar").focus();
+    });
+    document.getElementById("fechar").onclick = () => (aviso.hidden = true);
+    atualizar();
+  </script>
+</body>
+</html>

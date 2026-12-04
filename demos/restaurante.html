@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasa &amp; Lenha — Demonstração VizyonPro</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="demo.css">
+  <style>
+    :root { --fundo: #1f1a16; --creme: #f3e7d6; --brasa: #e08a3c; --carvao: #2b241f; --linha: #3b3029; }
+    * { box-sizing: border-box; margin: 0; }
+    body { background: var(--fundo); color: var(--creme); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; padding-bottom: 96px; }
+    a { color: inherit; }
+    .wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+    .logo { font: 700 26px Georgia, serif; letter-spacing: .02em; }
+    .logo span { color: var(--brasa); }
+    .info { font-size: 14px; opacity: .8; text-align: right; }
+    .hero { padding: 48px 0 40px; display: grid; gap: 28px; align-items: center; }
+    @media (min-width: 820px) { .hero { grid-template-columns: 1.1fr 1fr; } }
+    .hero h1 { font: 700 clamp(36px, 6vw, 60px)/1.05 Georgia, serif; }
+    .hero p { margin-top: 14px; max-width: 46ch; opacity: .85; }
+    .selos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .selos span { border: 1px solid var(--linha); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+    .hero__img { aspect-ratio: 4/3; border-radius: 20px; background:
+      radial-gradient(circle at 30% 70%, #ffb46b 0 8%, transparent 9%),
+      radial-gradient(circle at 55% 62%, #ff8a3d 0 10%, transparent 11%),
+      radial-gradient(circle at 72% 72%, #ffd39a 0 7%, transparent 8%),
+      linear-gradient(180deg, #3a2e26, #120e0b); position: relative; overflow: hidden; }
+    .hero__img::after { content: "Aberto hoje · 18h às 23h"; position: absolute; left: 16px; bottom: 16px; background: var(--creme); color: var(--fundo); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; }
+    .abas { position: sticky; top: 37px; z-index: 5; background: var(--fundo); display: flex; gap: 8px; overflow-x: auto; padding: 14px 0; border-bottom: 1px solid var(--linha); }
+    .abas button { flex: none; border: 1px solid var(--linha); background: transparent; color: var(--creme); border-radius: 999px; padding: 8px 16px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+    .abas button[aria-pressed="true"] { background: var(--brasa); border-color: var(--brasa); color: var(--fundo); }
+    .cardapio { display: grid; gap: 14px; padding: 24px 0; }
+    @media (min-width: 760px) { .cardapio { grid-template-columns: 1fr 1fr; } }
+    .prato { display: flex; gap: 14px; align-items: center; background: var(--carvao); border: 1px solid var(--linha); border-radius: 16px; padding: 14px; }
+    .prato__img { flex: none; width: 76px; height: 76px; border-radius: 12px; background: linear-gradient(135deg, #e08a3c, #7a3e1c); display: grid; place-items: center; font-size: 30px; }
+    .prato h3 { font-size: 17px; }
+    .prato p { font-size: 14px; opacity: .75; }
+    .prato__fim { margin-left: auto; display: grid; justify-items: end; gap: 8px; }
+    .preco { font-weight: 700; color: var(--brasa); white-space: nowrap; }
+    .qtd { display: flex; align-items: center; gap: 8px; }
+    .qtd button { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--brasa); background: transparent; color: var(--creme); font-size: 18px; cursor: pointer; }
+    .qtd button.mais { background: var(--brasa); color: var(--fundo); }
+    .qtd span { min-width: 16px; text-align: center; font-weight: 700; }
+    .sacola { position: fixed; left: 0; right: 0; bottom: 0; background: var(--creme); color: var(--fundo); padding: 14px 0; box-shadow: 0 -10px 30px rgba(0,0,0,.35); transform: translateY(110%); transition: transform .25s; }
+    .sacola.ativa { transform: none; }
+    .sacola .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .sacola strong { font-size: 18px; }
+    .sacola button { border: 0; border-radius: 999px; padding: 12px 20px; background: #25d366; color: #0b2e17; font: 700 15px system-ui, sans-serif; cursor: pointer; }
+    footer { border-top: 1px solid var(--linha); padding: 28px 0; font-size: 14px; opacity: .75; }
+  </style>
+</head>
+<body>
+  <div class="demo-faixa"><span><strong>Site de demonstração</strong> criado pela VizyonPro. O restaurante é fictício.</span><a href="../#projetos">Voltar para a VizyonPro</a></div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo">Brasa <span>&amp;</span> Lenha</div>
+      <div class="info">Delivery e retirada<br>Centro · Chapecó</div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Pizza na lenha, do forno direto para sua mesa.</h1>
+        <p>Escolha no cardápio, monte seu pedido e envie pelo WhatsApp. Sem aplicativo e sem taxa de plataforma.</p>
+        <div class="selos"><span>🔥 Forno a lenha</span><span>⏱️ Entrega em ~40 min</span><span>💳 Pix e cartão</span></div>
+      </div>
+      <div class="hero__img" role="img" aria-label="Pizza saindo do forno a lenha"></div>
+    </section>
+  </div>
+
+  <nav class="abas wrap" aria-label="Categorias do cardápio"></nav>
+  <main class="wrap"><div class="cardapio" id="cardapio"></div></main>
+
+  <footer><div class="wrap">Brasa &amp; Lenha · Ter a dom, 18h às 23h · Este é um site de demonstração.</div></footer>
+
+  <div class="sacola" id="sacola" aria-live="polite">
+    <div class="wrap">
+      <div><small id="sacola-itens">0 itens</small><br><strong id="sacola-total">R$ 0,00</strong></div>
+      <button id="enviar">Enviar pedido pelo WhatsApp</button>
+    </div>
+  </div>
+
+  <div class="demo-aviso" id="aviso" hidden role="dialog" aria-modal="true" aria-labelledby="aviso-titulo">
+    <div>
+      <h2 id="aviso-titulo">Pedido montado ✅</h2>
+      <p>Num site real, esta mensagem abriria direto no WhatsApp do restaurante:</p>
+      <pre id="aviso-msg"></pre>
+      <button id="fechar">Entendi</button>
+    </div>
+  </div>
+
+  <script>
+    const PRATOS = [
+      { id: 1, cat: "Pizzas", nome: "Margherita", desc: "Molho de tomate, muçarela, manjericão", preco: 52, emoji: "🍕" },
+      { id: 2, cat: "Pizzas", nome: "Calabresa", desc: "Calabresa artesanal, cebola roxa", preco: 56, emoji: "🍕" },
+      { id: 3, cat: "Pizzas", nome: "Quatro queijos", desc: "Muçarela, gorgonzola, parmesão, provolone", preco: 64, emoji: "🧀" },
+      { id: 4, cat: "Pizzas", nome: "Frango com catupiry", desc: "Frango desfiado e catupiry original", preco: 60, emoji: "🍕" },
+      { id: 5, cat: "Entradas", nome: "Pão de alho", desc: "Na lenha, com manteiga de ervas", preco: 22, emoji: "🥖" },
+      { id: 6, cat: "Entradas", nome: "Bruschetta", desc: "Tomate, alho e azeite", preco: 26, emoji: "🍅" },
+      { id: 7, cat: "Bebidas", nome: "Refrigerante lata", desc: "350 ml", preco: 7, emoji: "🥤" },
+      { id: 8, cat: "Bebidas", nome: "Suco natural", desc: "Laranja, uva ou maracujá", preco: 12, emoji: "🧃" },
+      { id: 9, cat: "Sobremesas", nome: "Pizza de chocolate", desc: "Chocolate ao leite e morango", preco: 48, emoji: "🍫" },
+    ];
+    const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const carrinho = {};
+    const cats = [...new Set(PRATOS.map((p) => p.cat))];
+    let atual = cats[0];
+
+    const abas = document.querySelector(".abas");
+    cats.forEach((c) => {
+      const b = document.createElement("button");
+      b.textContent = c;
+      b.onclick = () => { atual = c; desenhar(); };
+      abas.append(b);
+    });
+
+    function desenhar() {
+      abas.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.textContent === atual));
+      document.getElementById("cardapio").innerHTML = PRATOS.filter((p) => p.cat === atual).map((p) => `
+        <article class="prato">
+          <div class="prato__img" aria-hidden="true">${p.emoji}</div>
+          <div><h3>${p.nome}</h3><p>${p.desc}</p></div>
+          <div class="prato__fim">
+            <span class="preco">${brl(p.preco)}</span>
+            <div class="qtd">
+              <button aria-label="Remover ${p.nome}" data-menos="${p.id}">−</button>
+              <span>${carrinho[p.id] || 0}</span>
+              <button class="mais" aria-label="Adicionar ${p.nome}" data-mais="${p.id}">+</button>
+            </div>
+          </div>
+        </article>`).join("");
+      const itens = Object.values(carrinho).reduce((a, b) => a + b, 0);
+      const total = PRATOS.reduce((s, p) => s + (carrinho[p.id] || 0) * p.preco, 0);
+      document.getElementById("sacola-itens").textContent = itens === 1 ? "1 item" : `${itens} itens`;
+      document.getElementById("sacola-total").textContent = brl(total);
+      document.getElementById("sacola").classList.toggle("ativa", itens > 0);
+    }
+
+    document.getElementById("cardapio").addEventListener("click", (e) => {
+      const mais = e.target.dataset.mais, menos = e.target.dataset.menos;
+      if (mais) carrinho[mais] = (carrinho[mais] || 0) + 1;
+      if (menos && carrinho[menos]) { carrinho[menos]--; if (!carrinho[menos]) delete carrinho[menos]; }
+      if (mais || menos) desenhar();
+    });
+
+    const aviso = document.getElementById("aviso");
+    document.getElementById("enviar").onclick = () => {
+      const linhas = PRATOS.filter((p) => carrinho[p.id]).map((p) => `${carrinho[p.id]}x ${p.nome} — ${brl(carrinho[p.id] * p.preco)}`);
+      const total = PRATOS.reduce((s, p) => s + (carrinho[p.id] || 0) * p.preco, 0);
+      document.getElementById("aviso-msg").textContent = `Olá, Brasa & Lenha! Quero fazer um pedido:\n\n${linhas.join("\n")}\n\nTotal: ${brl(total)}`;
+      aviso.hidden = false;
+      document.getElementById("fechar").focus();
+    };
+    document.getElementById("fechar").onclick = () => (aviso.hidden = true);
+    desenhar();
+  </script>
+</body>
+</html>
