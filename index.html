@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loude — Sites, sistemas e lojas virtuais</title>
+  <meta name="description" content="Desenvolvedor freelancer: sites profissionais, lojas virtuais e sistemas sob medida para pequenos negócios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="wrap topo__in">
+      <a href="#" class="marca" aria-label="Início" data-i18n-aria="marca.aria">
+        <span class="marca__sinal" aria-hidden="true"></span>
+        <span data-cfg="nome">Loude</span><span class="marca__dev">.dev</span>
+      </a>
+      <nav id="nav" class="nav">
+        <a href="#projetos" data-i18n="nav.projetos">Projetos</a>
+        <a href="#servicos" data-i18n="nav.servicos">Serviços</a>
+        <a href="#processo" data-i18n="nav.processo">Como trabalho</a>
+        <a href="#sobre" data-i18n="nav.sobre">Sobre</a>
+        <a href="#contato" class="btn btn--sm" data-i18n="cta.orcamento">Pedir orçamento</a>
+      </nav>
+      <div class="idiomas" role="group" aria-label="Idioma · Language · Langue">
+        <button type="button" data-lang="pt" lang="pt" aria-pressed="true" title="Português">PT</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" data-lang="fr" lang="fr" aria-pressed="false" title="Français">FR</button>
+      </div>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menu</button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__texto">
+          <h1 data-i18n="hero.titulo">Seu negócio merece um site que trabalha por você.</h1>
+          <p class="hero__lead" data-i18n="hero.lead">Eu crio sites, lojas virtuais e sistemas sob medida para pequenos negócios. Cuido da parte técnica do começo ao fim, e você continua focado no que faz de melhor.</p>
+          <div class="hero__acoes">
+            <a href="#contato" class="btn" data-i18n="hero.cta">Pedir orçamento grátis</a>
+            <a href="#projetos" class="btn btn--linha" data-i18n="hero.verProjetos">Ver projetos</a>
+          </div>
+          <ul class="garantias">
+            <li data-i18n-html="hero.g1"><strong>Entrega em 7 a 15 dias</strong> para sites institucionais</li>
+            <li data-i18n-html="hero.g2"><strong>Conversa direta</strong> comigo, sem intermediários</li>
+            <li data-i18n-html="hero.g3"><strong>30 dias de suporte</strong> depois do lançamento</li>
+          </ul>
+        </div>
+
+        <!-- Interactive preview: the memorable element -->
+        <div class="previa" aria-label="Exemplo de site por tipo de negócio" data-i18n-aria="previa.aria">
+          <p class="previa__pergunta" id="previa-label" data-i18n="previa.pergunta">Qual é o seu negócio?</p>
+          <div class="previa__tipos" role="radiogroup" aria-labelledby="previa-label">
+            <button role="radio" aria-checked="true" data-tipo="salao" data-i18n="previa.salao">Salão</button>
+            <button role="radio" aria-checked="false" data-tipo="restaurante" data-i18n="previa.restaurante">Restaurante</button>
+            <button role="radio" aria-checked="false" data-tipo="loja" data-i18n="previa.loja">Loja</button>
+            <button role="radio" aria-checked="false" data-tipo="clinica" data-i18n="previa.clinica">Clínica</button>
+          </div>
+          <div class="janela" data-tema="salao">
+            <div class="janela__barra">
+              <span></span><span></span><span></span>
+              <div class="janela__url" data-p="url">studioaurora.com.br</div>
+            </div>
+            <div class="janela__corpo">
+              <div class="mini-nav"><b data-p="marca">Studio Aurora</b><i></i><i></i><i></i></div>
+              <div class="mini-hero">
+                <p class="mini-titulo" data-p="titulo">Tranças e cuidados com hora marcada</p>
+                <span class="mini-btn" data-p="cta">Agendar horário</span>
+              </div>
+              <div class="mini-cards">
+                <div><em data-p="i1">Box braids</em><small data-p="v1">a partir de R$ 180</small></div>
+                <div><em data-p="i2">Hidratação</em><small data-p="v2">a partir de R$ 90</small></div>
+                <div><em data-p="i3">Nagô</em><small data-p="v3">a partir de R$ 120</small></div>
+              </div>
+            </div>
+          </div>
+          <p class="previa__nota" data-i18n="previa.nota">Cada negócio pede um site diferente. Esse é só um esboço; o seu é desenhado do zero.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="secao">
+      <div class="wrap">
+        <div class="secao__topo">
+          <h2 data-i18n="nav.projetos">Projetos</h2>
+          <p data-i18n="projetos.sub">Sistemas que desenvolvi do zero, do banco de dados à tela.</p>
+        </div>
+
+        <article class="caso caso--destaque">
+          <div class="caso__tela tela-danlingo" aria-hidden="true">
+            <div class="td-nav"><b>Danlingo</b><i></i><i></i><span></span></div>
+            <div class="td-corpo">
+              <div class="td-texto">
+                <p class="td-par" data-i18n="dan.par">Crioulo haitiano ⇄ Inglês</p>
+                <p class="td-titulo" data-i18n="dan.tela">Um intérprete na linha em minutos</p>
+                <span class="td-btn"></span>
+              </div>
+              <div class="td-card">
+                <p data-i18n="dan.reservar">Reservar</p>
+                <div class="td-opcoes"><i class="ativo"></i><i></i></div>
+                <div class="td-horas"><i></i><i class="ativo"></i><i></i><i></i></div>
+                <span class="td-btn td-btn--cheio"></span>
+              </div>
+            </div>
+          </div>
+          <div class="caso__info">
+            <p class="caso__tipo" data-i18n="dan.tipo">Plataforma web · Interpretação e idiomas</p>
+            <h3>Danlingo</h3>
+            <p data-i18n="dan.desc">Plataforma que conecta clientes a intérpretes de crioulo haitiano e inglês. O cliente reserva uma chamada ou um intérprete, na hora ou com antecedência, e o administrador aprova os intérpretes e distribui os atendimentos.</p>
+            <ul class="caso__lista">
+              <li data-i18n="dan.l1">Reserva imediata ou agendada</li>
+              <li data-i18n="dan.l2">Cadastro de intérpretes com ID automático e aprovação</li>
+              <li data-i18n="dan.l3">Painéis separados para cliente, intérprete e admin</li>
+              <li data-i18n="dan.l4">Site em três idiomas: crioulo haitiano, francês e inglês</li>
+              <li data-i18n="dan.l5">Aviso ao intérprete por SMS</li>
+              <li data-i18n="dan.l6">Banco de dados na nuvem e pronto para publicar com Docker</li>
+              <li data-i18n="dan.l7">Testes automáticos do fluxo completo a cada atualização</li>
+            </ul>
+            <p class="caso__stack">Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL (Supabase) · Next.js · Tailwind · Docker</p>
+            <div class="caso__links">
+              <a href="https://github.com/loudedje/system-Danlingo" class="link" target="_blank" rel="noopener" data-i18n="dan.codigo">Ver código no GitHub</a>
+              <a href="#contato" class="link" data-servico="sistema" data-assunto="dan.assunto" data-i18n="dan.quero">Quero uma plataforma assim</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAIXA CTA -->
+    <section class="faixa">
+      <div class="wrap faixa__in">
+        <p data-i18n="faixa.texto">Gostou de algum? Me conte sobre o seu negócio e eu monto uma proposta.</p>
+        <a href="#contato" class="btn btn--claro" data-i18n="cta.orcamento">Pedir orçamento</a>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="secao">
+      <div class="wrap">
+        <div class="secao__topo">
+          <h2 data-i18n="nav.servicos">Serviços</h2>
+          <p data-i18n="servicos.sub">Preço claro antes de começar. Sem taxa escondida no meio do caminho.</p>
+        </div>
+
+        <div class="servicos">
+          <article class="servico servico--principal">
+            <h3 data-i18n="servico.site">Site profissional</h3>
+            <p class="preco" data-i18n-html="site.preco">a partir de <strong>R$ 1.200</strong></p>
+            <p data-i18n="site.desc">Para quem precisa aparecer no Google e passar confiança logo no primeiro clique.</p>
+            <ul>
+              <li data-i18n="site.l1">Até 5 páginas, pensado para celular</li>
+              <li data-i18n="site.l2">Botão de WhatsApp e formulário de contato</li>
+              <li data-i18n="site.l3">Domínio, hospedagem e HTTPS configurados</li>
+              <li data-i18n="site.l4">2 rodadas de ajustes inclusas</li>
+            </ul>
+            <a href="#contato" class="btn" data-servico="site" data-i18n="site.cta">Quero meu site</a>
+          </article>
+
+          <article class="servico">
+            <h3 data-i18n="servico.loja">Loja virtual</h3>
+            <p class="preco" data-i18n-html="loja.preco">a partir de <strong>R$ 2.500</strong></p>
+            <p data-i18n="loja.desc">Venda pela internet com pagamento por Pix, cartão e boleto.</p>
+            <ul>
+              <li data-i18n="loja.l1">Catálogo, carrinho e checkout</li>
+              <li data-i18n="loja.l2">Painel para cadastrar produtos</li>
+              <li data-i18n="loja.l3">Cálculo de frete</li>
+            </ul>
+            <a href="#contato" class="link" data-servico="loja" data-i18n="loja.cta">Quero vender online</a>
+          </article>
+
+          <article class="servico">
+            <h3 data-i18n="servico.sistema">Sistema sob medida</h3>
+            <p class="preco" data-i18n-html="sistema.preco"><strong>Orçamento personalizado</strong></p>
+            <p data-i18n="sistema.desc">Agenda, controle de clientes, estoque, financeiro: o que sua rotina pedir.</p>
+            <ul>
+              <li data-i18n="sistema.l1">Feito para o seu processo, não o contrário</li>
+              <li data-i18n="sistema.l2">Acesso pelo navegador e celular</li>
+              <li data-i18n="sistema.l3">Login e dados separados por usuário</li>
+            </ul>
+            <a href="#contato" class="link" data-servico="sistema" data-i18n="sistema.cta">Conversar sobre meu sistema</a>
+          </article>
+
+          <article class="servico">
+            <h3 data-i18n="servico.manutencao">Manutenção</h3>
+            <p class="preco" data-i18n-html="manutencao.preco">a partir de <strong>R$ 150/mês</strong></p>
+            <p data-i18n="manutencao.desc">Seu site atualizado, seguro e no ar, sem você precisar pensar nisso.</p>
+            <ul>
+              <li data-i18n="manutencao.l1">Backups e atualizações</li>
+              <li data-i18n="manutencao.l2">Pequenas alterações de conteúdo</li>
+              <li data-i18n="manutencao.l3">Atendimento por WhatsApp</li>
+            </ul>
+            <a href="#contato" class="link" data-servico="manutencao" data-i18n="manutencao.cta">Contratar manutenção</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section id="processo" class="secao secao--alt">
+      <div class="wrap">
+        <div class="secao__topo">
+          <h2 data-i18n="nav.processo">Como trabalho</h2>
+          <p data-i18n="processo.sub">Você acompanha cada etapa e sabe sempre o que vem a seguir.</p>
+        </div>
+        <ol class="passos">
+          <li>
+            <h3 data-i18n="passo1.t">Conversa</h3>
+            <p data-i18n="passo1.p">Uma chamada rápida para entender seu negócio, seu público e o que você precisa.</p>
+          </li>
+          <li>
+            <h3 data-i18n="passo2.t">Proposta</h3>
+            <p data-i18n="passo2.p">Você recebe escopo, prazo e valor por escrito. Só começo depois do seu ok.</p>
+          </li>
+          <li>
+            <h3 data-i18n="passo3.t">Desenvolvimento</h3>
+            <p data-i18n="passo3.p">Mostro o andamento em um link de teste. Você comenta e eu ajusto.</p>
+          </li>
+          <li>
+            <h3 data-i18n="passo4.t">Lançamento</h3>
+            <p data-i18n="passo4.p">Coloco tudo no ar, te ensino a usar e fico de suporte por 30 dias.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="wrap sobre">
+        <div class="sobre__foto" aria-hidden="true"><span data-cfg="inicial">L</span></div>
+        <div class="sobre__texto">
+          <h2><span data-i18n="sobre.ola">Prazer, sou</span> <span data-cfg="nome">Loude</span>.</h2>
+          <p data-i18n="sobre.p1">Sou desenvolvedor full stack e estudante de Ciência da Computação. Trabalho com front-end e back-end, então consigo entregar desde uma página simples até um sistema completo com banco de dados e login.</p>
+          <p data-i18n="sobre.p2">Gosto de projetos em que a tecnologia resolve um problema real: a agenda que vive no caderno, o cliente que não encontra seu contato, a venda que se perde porque não tem loja online.</p>
+          <ul class="tags">
+            <li data-i18n="sobre.htmlcss">HTML e CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li>
+            <li>Next.js</li><li>Node.js</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+      <div class="wrap contato__grid">
+        <div>
+          <h2 data-i18n="contato.titulo">Tem uma ideia? Vamos tirar do papel.</h2>
+          <p data-i18n="contato.sub">Respondo em até 24 horas úteis. O orçamento é gratuito e sem compromisso.</p>
+          <ul class="canais">
+            <li><a data-cfg-href="whatsapp" href="#">WhatsApp</a></li>
+            <li><a data-cfg-href="email" href="#" data-i18n="contato.email">E-mail</a></li>
+            <li><a data-cfg-href="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a data-cfg-href="github" href="#" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-orcamento" novalidate>
+          <label><span data-i18n="form.nome">Seu nome</span>
+            <input name="nome" required autocomplete="name">
+          </label>
+          <label><span data-i18n="form.servico">O que você precisa?</span>
+            <select name="servico">
+              <option value="site" data-i18n="servico.site">Site profissional</option>
+              <option value="loja" data-i18n="servico.loja">Loja virtual</option>
+              <option value="sistema" data-i18n="servico.sistema">Sistema sob medida</option>
+              <option value="manutencao" data-i18n="servico.manutencaoSite">Manutenção de site</option>
+              <option value="indefinido" data-i18n="servico.indefinido">Ainda não sei</option>
+            </select>
+          </label>
+          <label><span data-i18n="form.mensagem">Conte um pouco sobre o projeto</span>
+            <textarea name="mensagem" rows="4" required></textarea>
+          </label>
+          <p class="form__erro" role="alert" hidden data-i18n="form.erro">Preencha seu nome e uma descrição do projeto para continuar.</p>
+          <button class="btn btn--claro" type="submit" data-i18n="form.enviar">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__in">
+      <p><strong><span data-cfg="nome">Loude</span>.dev</strong> · <span data-i18n="rodape.slogan">Sites, lojas e sistemas para pequenos negócios</span></p>
+      <p>© <span id="ano"></span> <span data-i18n="rodape.direitos">Todos os direitos reservados.</span></p>
+    </div>
+  </footer>
+
+  <a class="zap" data-cfg-href="whatsapp" href="#" aria-label="Falar no WhatsApp" data-i18n-aria="zap.aria">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+  </a>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
