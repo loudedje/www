@@ -65,8 +65,10 @@ a { color: inherit; }
 /* ---------- Topo ---------- */
 .topo { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--nevoa) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
 .topo__in { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.marca { display: flex; align-items: center; gap: 8px; font: 800 1.25rem var(--f-titulo); text-decoration: none; }
-.marca__dev { color: var(--cinza); font-weight: 500; margin-left: -8px; }
+.marca { display: flex; align-items: center; gap: 2px; color: var(--tinta); font: 800 1.25rem var(--f-titulo); text-decoration: none; }
+.marca__dev { color: var(--cinza); font-weight: 500; }
+.marca__v { width: 1.6em; height: 1.6em; flex: none; }
+.marca__nome { letter-spacing: -0.02em; }
 .marca__sinal { width: 14px; height: 14px; background: var(--girassol); border: 2px solid var(--tinta); border-radius: 4px; transform: rotate(45deg); }
 .nav { display: flex; align-items: center; gap: 24px; white-space: nowrap; }
 .nav a:not(.btn) { text-decoration: none; font-weight: 500; color: var(--cinza); }
