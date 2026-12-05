@@ -5,7 +5,7 @@ const CONFIG = {
   nome: "Loude",
   whatsapp: "5549984245483",           // DDI + DDD + número, só dígitos
   email: "devloude20@gmail.com",
-  instagram: "https://instagram.com/vizyonpro_",
+  instagram: "https://instagram.com/vizyon.pro",
   github: "https://github.com/loudedje",
   foto: "",                              // ex.: "foto.jpg" (deixe vazio para mostrar a inicial)
 };
